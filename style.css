@@ -1,0 +1,10 @@
+.slidev-layout {
+  h2 {
+    font-weight: bold;
+  }
+
+  h3 {
+    color: #000;
+    font-weight: bold;
+  }
+}
