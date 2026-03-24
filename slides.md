@@ -367,3 +367,7 @@ transition: slide-left
 - Chemical Engineering Thermodynamics, Y.V.C. Rao, Universities Press, 2001.
 - Introduction to Chemical Engineering Thermodynamics, J.M. Smith, H.C. Van Ness, M.M. Abbott, McGraw-Hill Education, 2005.
 - [Demonstration of fugacity coefficient estimation in Wolfram Mathematica](https://youtu.be/TvtE-nJZfj8)
+
+## Acknowledgements
+
+Thanks to our professor, Ranjana Das Ma'am, for all the guidance and support throughout the course and for providing us with the foundations to explain the concepts in this presentation.
