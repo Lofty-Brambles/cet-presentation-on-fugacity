@@ -15,7 +15,7 @@ Jadavpur University | Chemical Engineering Thermodynamics [ChE/PC/B/T/223]
 
 <style>
   p {
-    color: #333;
+    color: #000;
     font-weight: 600;
   }
 </style>
@@ -313,6 +313,12 @@ $$
 \ln{\phi} = Z - 1 - \ln{(Z - B)} - \frac{a}{bRT}\ln{(\frac{Z + B}{Z})}
 $$
 
+<style>
+  h3 {
+    color: #fff;
+  }
+</style>
+
 ---
 layout: center
 transition: slide-left
@@ -360,5 +366,4 @@ transition: slide-left
 
 - Chemical Engineering Thermodynamics, Y.V.C. Rao, Universities Press, 2001.
 - Introduction to Chemical Engineering Thermodynamics, J.M. Smith, H.C. Van Ness, M.M. Abbott, McGraw-Hill Education, 2005.
-- Demonstration of fugacity coefficient estimation in Wolfram Mathematica: [Wolfram Demonstrations Project](https://demonstrations.wolfram.com/FugacityCoefficientOfWaterUsingThePengRobinsonEquationOfState/)
-
+- [Demonstration of fugacity coefficient estimation in Wolfram Mathematica](https://youtu.be/TvtE-nJZfj8)

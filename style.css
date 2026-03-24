@@ -1,6 +1,7 @@
 .slidev-layout {
   h2 {
     font-weight: bold;
+    text-decoration: underline;
   }
 
   h3 {
